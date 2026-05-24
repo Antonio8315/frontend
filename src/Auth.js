@@ -19,7 +19,7 @@ function Auth({ onLoginSuccess }) {
       const response = await axios.post(`http://localhost:5000/api/${endpoint}`, payload);
       
       if (isLogin) {
-        // Передаємо дані користувача в батьківський компонент App.js
+
         onLoginSuccess(response.data.user);
       } else {
         setMessage('Реєстрація успішна! Тепер увійдіть.');
